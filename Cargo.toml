@@ -1,0 +1,6 @@
+[package]
+name = "rust-wiki-cli-8990"
+version = "0.1.1"
+edition = "2021"
+
+[dependencies]
